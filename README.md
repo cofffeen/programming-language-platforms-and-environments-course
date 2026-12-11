@@ -1,1 +1,6 @@
-# programming-language-platforms-and-environments-course
+# Отчёты по лабораторным работам
+
+- [Лабораторная работа №1](lab-1/report.md)
+- [Лабораторная работа №2](lab-2/report.md)
+- [Лабораторная работа №3](lab-3/report.md)
+- [Лабораторная работа №4 с доп заланием](lab-4/report.md)
