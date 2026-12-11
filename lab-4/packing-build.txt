@@ -1,0 +1,4 @@
+packing.cpp: In function 'int main()':
+packing.cpp:47:23: warning: taking address of packed member of 'PackedMixed' may result in an unaligned pointer value [-Waddress-of-packed-member]
+   47 |     double* pointer = &value.d;
+      |                       ^~~~~~~~

@@ -1,0 +1,1 @@
+failed: no PMU supports the memory events

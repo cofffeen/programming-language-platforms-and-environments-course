@@ -1,0 +1,23 @@
+Iterations per thread: 100000000
+Assumed cache line: 64
+Adjacent size: 64, padded element size: 64
+Adjacent addresses: 0xffffd388b180 0xffffd388b188
+Padded addresses: 0xffffd388b100 0xffffd388b140
+Run 1
+Adjacent: 2195.575 ms; CPU0=0->0; CPU1=1->1; counters=100000000,100000000
+Padded: 354.854 ms; CPU0=0->0; CPU1=1->1; counters=100000000,100000000
+Run 2
+Padded: 345.806 ms; CPU0=0->0; CPU1=1->1; counters=100000000,100000000
+Adjacent: 2322.519 ms; CPU0=0->0; CPU1=1->1; counters=100000000,100000000
+Run 3
+Adjacent: 2108.582 ms; CPU0=0->0; CPU1=1->1; counters=100000000,100000000
+Padded: 342.991 ms; CPU0=0->0; CPU1=1->1; counters=100000000,100000000
+Run 4
+Padded: 345.178 ms; CPU0=0->0; CPU1=1->1; counters=100000000,100000000
+Adjacent: 2328.196 ms; CPU0=0->0; CPU1=1->1; counters=100000000,100000000
+Run 5
+Adjacent: 2301.530 ms; CPU0=0->0; CPU1=1->1; counters=100000000,100000000
+Padded: 342.241 ms; CPU0=0->0; CPU1=1->1; counters=100000000,100000000
+Adjacent median: 2301.530 ms
+Padded median: 345.178 ms
+Speedup adjacent/padded: 6.668

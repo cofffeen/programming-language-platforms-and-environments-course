@@ -1,0 +1,11 @@
+N: 10000000
+Particle size: 28
+Run 1: AoS=15.574 ms, SoA=38.708 ms
+Run 2: AoS=16.114 ms, SoA=38.656 ms
+Run 3: AoS=12.214 ms, SoA=37.405 ms
+Run 4: AoS=25.484 ms, SoA=37.428 ms
+Run 5: AoS=15.198 ms, SoA=38.081 ms
+AoS median: 15.574 ms
+SoA median: 38.081 ms
+Speedup AoS/SoA: 0.409
+Checksums: 15105000000.000 15105000000.000
