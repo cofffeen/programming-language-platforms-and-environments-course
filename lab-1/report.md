@@ -204,3 +204,39 @@ g++ simple.o -o simple
 root@4260b72e72c6:/work/lab-1# ./simple
 Result: 25, Counter: 1, Magic: 42
 ```
+
+## Задача B. Наследие
+
+В файле legacy.c была ошибка в объявлении переменной, поэтому нужно было заменить `P(R,n)=128` на `P(R,F) n=128`, чтобы явно указать тип int
+
+Макросы раскрыты командой:
+```bash
+gcc -E -P legacy.c -o legacy_expanded.c
+```
+
+Ожидаемые значения закодированы количеством вложенных вызовов z(), создающих узлы связного списка. Скрипт solve.py подсчитывает эти вызовы и обращает преобразования входных символов
+
+**Команды**
+
+```bash
+gcc -std=c17 -O0 legacy.c -o legacy
+gcc -E -P legacy.c -o legacy_expanded.c
+python3 solve.py
+```
+
+**Результат**
+
+```text
+flag{i_considered_giving_only_the_binary_24412707}
+```
+
+**Проверка**
+
+```bash
+printf '%s\n' 'flag{i_considered_giving_only_the_binary_24412707}' | ./legacy
+echo $?
+```
+
+```text
+0
+```
